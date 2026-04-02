@@ -145,6 +145,7 @@ public class BgLoader : MonoBehaviour
         if (op.status == OperationStatus.Success && op.result != null)
         {
             // 把实例化出来的对象挂到当前脚本所在节点下面（保持本地坐标不乱）
+            ///11111
             op.result.transform.SetParent(transform, false);
         }
         else
