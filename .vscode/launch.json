@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Attach to Unity (Unity Extension)",
+            "type": "unity",
+            "request": "attach",
+            "ip": "127.0.0.1",
+            "port": 56000
+        },
+        {
+            "name": "Attach to Unity (VSTUC)",
+            "type": "vstuc",
+            "request": "attach"
+        }
+     ]
+}

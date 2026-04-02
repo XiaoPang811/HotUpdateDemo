@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 04d4b10611b54474c9d5d0777bfb3989, type: 3}
+  m_Name: Records
+  m_EditorClassIdentifier: 
+  data:
+  - file: bgbuild_v3_e640bc284c8cd748007928ef81efc12b.json
+    size: 8894389
+    timestamp: 134194859526467603
+    date: "2026\u5E7404\u670801\u65E5-10\u65F659\u520612\u79D2"
+    platform: Windows
+    elapsed: 9.623
+    changes:
+    - bgbuild_bggroup_0c9e634f6456157051193473e72486eb
+    - bgbuild_v3_e640bc284c8cd748007928ef81efc12b.json
+    - versions_00dc45e493ca9dafb9f2ba7cbdb47ae7.json
+    build: BgBuild
+  - file: bgbuild_v2_251fb0abad7e5588b275ba5f9a01b3cc.json
+    size: 6347507
+    timestamp: 134182116444207679
+    date: "2026\u5E7403\u670817\u65E5-17\u65F600\u520644\u79D2"
+    platform: Windows
+    elapsed: 12.132
+    changes:
+    - bgbuild_bggroup_77881c59a61e617d8ae3831446d99093
+    - bgbuild_v2_251fb0abad7e5588b275ba5f9a01b3cc.json
+    - versions_f6779798aaf6be50774b770e580ca638.json
+    build: BgBuild
+  - file: bgbuild_v1_eb051f080b15d969994e2dfffa3d9245.json
+    size: 2965158
+    timestamp: 134181919734298226
+    date: "2026\u5E7403\u670817\u65E5-11\u65F632\u520653\u79D2"
+    platform: Windows
+    elapsed: 12.315
+    changes:
+    - bgbuild_bggroup_e65e0c97c6ac9a807040d3ea5b83ba33
+    - bgbuild_v1_eb051f080b15d969994e2dfffa3d9245.json
+    - versions_556c004ba0fcbd0d300a6aa2c162df6b.json
+    build: BgBuild
+  - file: bgbuild_v1_eb051f080b15d969994e2dfffa3d9245.json
+    size: 2965158
+    timestamp: 134181892114292768
+    date: "2026\u5E7403\u670817\u65E5-10\u65F646\u520651\u79D2"
+    platform: Windows
+    elapsed: 15.224
+    changes:
+    - bgbuild_bggroup_e65e0c97c6ac9a807040d3ea5b83ba33
+    - bgbuild_v1_eb051f080b15d969994e2dfffa3d9245.json
+    - versions_f3235d6a1754dea40e86c58eddf7f252.json
+    build: BgBuild
+  - file: bgbuild_v1_eb051f080b15d969994e2dfffa3d9245.json
+    size: 2965158
+    timestamp: 134181285870706759
+    date: "2026\u5E7403\u670816\u65E5-17\u65F656\u520627\u79D2"
+    platform: Windows
+    elapsed: 8.269
+    changes:
+    - bgbuild_bggroup_e65e0c97c6ac9a807040d3ea5b83ba33
+    - bgbuild_v1_eb051f080b15d969994e2dfffa3d9245.json
+    - versions_6f24d8c47b39643865940cbc629d6b29.json
+    build: BgBuild
+  - file: bgbuild_v1_eb051f080b15d969994e2dfffa3d9245.json
+    size: 2965284
+    timestamp: 134181249005984399
+    date: "2026\u5E7403\u670816\u65E5-16\u65F655\u520600\u79D2"
+    platform: Windows
+    elapsed: 4.39
+    changes:
+    - bgbuild_bggroup_e65e0c97c6ac9a807040d3ea5b83ba33
+    - bgbuild_v1_eb051f080b15d969994e2dfffa3d9245.json
+    - versions_635811573ccdfcb4f1725ef2b0be8feb.json
+    build: BgBuild
+  - file: build_v1_0f2b82c24fd97f833735b07b75137a7c.json
+    size: 399
+    timestamp: 134181240420961680
+    date: "2026\u5E7403\u670816\u65E5-16\u65F640\u520642\u79D2"
+    platform: Windows
+    elapsed: 0.025
+    changes:
+    - build_v1_0f2b82c24fd97f833735b07b75137a7c.json
+    - versions_d810b276e2f9596c786667b9c09b9faf.json
+    build: Build
