@@ -1,4 +1,5 @@
 using System;
+using System.IO;
 using System.Linq;
 using System.Reflection;
 using UnityEngine;
@@ -11,6 +12,7 @@ public class HotUpdateBootstrap : MonoBehaviour
 
     private void Start()
     {
+#if UNITY_EDITOR
         var asm = AppDomain.CurrentDomain.GetAssemblies()
             .FirstOrDefault(a => string.Equals(a.GetName().Name, hotUpdateAssemblyName, StringComparison.Ordinal));
         if (asm == null)
@@ -18,6 +20,17 @@ public class HotUpdateBootstrap : MonoBehaviour
             Debug.LogError($"HotUpdate assembly not found: {hotUpdateAssemblyName}");
             return;
         }
+#else
+        var dllPath = Path.Combine(Application.streamingAssetsPath, "HotUpdate/HotUpdate.dll.bytes");
+        if (!File.Exists(dllPath))
+        {
+            Debug.LogError($"HotUpdate dll not found at path: {dllPath}");
+            return;
+        }
+
+        var dllBytes = File.ReadAllBytes(dllPath);
+        var asm = Assembly.Load(dllBytes);
+#endif
 
         var type = asm.GetType(entryTypeName, false);
         if (type == null)
