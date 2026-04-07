@@ -4,7 +4,7 @@ namespace HotUpdate
     {
         public static string Hello()
         {
-            return "Hello from HotUpdate.dll";
+            return "这是网络下载的 Version 3.0！";
         }
     }
 }
